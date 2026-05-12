@@ -6,7 +6,7 @@ This project analyzes movie data collected from the TMDb API to explore what mak
 
 ## Research Question
 
-Which movie characteristics, such as genre, runtime, popularity, or release year, are most associated with higher audience ratings?
+Which movie characteristics, such as genre, runtime, popularity, or release year are most associated with higher audience ratings?
 
 ## Data Source
 
@@ -56,13 +56,13 @@ Key tests included:
 
 ## Key Findings
 
-Genre appeared to be one of the strongest factors related to audience ratings. Drama and Documentary movies generally scored higher, while genres like Horror and Action tended to rate lower.
+Genre appeared to be one of the strongest factors related to audience ratings. Drama and Documentary movies generally scored higher while genres like Horror and Action tended to rate lower.
 
 Vote count had a stronger relationship with rating than popularity did. This suggests that audience engagement may matter more than general buzz.
 
 Popularity alone was not a strong predictor of higher ratings. A movie can be widely viewed or discussed without necessarily being rated highly.
 
-Average ratings also appeared fairly stable across decades, suggesting there was no major evidence of rating inflation or deflation over time.
+Average ratings also appeared fairly stable across decades; suggesting there was no major evidence of rating inflation or deflation over time.
 
 ## Limitations
 
